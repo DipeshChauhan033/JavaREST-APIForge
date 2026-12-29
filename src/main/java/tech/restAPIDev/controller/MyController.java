@@ -1,0 +1,49 @@
+package tech.restAPIDev.controller;
+
+import java.lang.reflect.Array;
+import java.util.Arrays;
+import java.util.List;
+import java.util.Map;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.ResponseBody;
+
+import tech.restAPIDev.pojo.User;
+import tech.restAPIDev.service.MyService;
+
+//@RestController //Class Level , if use this than can remove controller annotation bcz it is @Controller+@ResponseBody
+@Controller
+@RequestMapping("/mystartup")
+public class MyController {
+	
+	@Autowired
+	public MyService myService;
+	
+	@GetMapping("/read")
+	@ResponseBody
+	public String msg(	) {
+		return "Hello";
+	}
+
+	@GetMapping("/sales")
+	@ResponseBody
+	public Map<Integer, Integer> readSales(){
+		return myService.readSales();
+		
+	}
+	
+	@GetMapping("/usersData")
+	@ResponseBody
+	public List<User> readUsersData(){
+		User user1 = new User(101,"Jaydeep","7984648044","Gandhinagar");
+		User user2= new User(102,"Mandeep","7984648055","Gandhinaar");
+		User user3 = new User(103,"Sandeep","7984648066","Ahmedabadr");
+		
+		List<User> UserList = Arrays.asList(user1,user2,user3);
+		
+		return UserList;
+	}
+}
