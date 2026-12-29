@@ -11,6 +11,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseBody;
 
+import tech.restAPIDev.entity.DataEntity;
 import tech.restAPIDev.pojo.User;
 import tech.restAPIDev.service.MyService;
 
@@ -45,5 +46,12 @@ public class MyController {
 		List<User> UserList = Arrays.asList(user1,user2,user3);
 		
 		return UserList;
+	}
+	
+	@GetMapping("/readTableData")
+	@ResponseBody
+	public List<DataEntity> readTableData() {
+		List<DataEntity> allResources = myService.readAllResources();
+		return allResources;
 	}
 }

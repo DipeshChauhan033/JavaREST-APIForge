@@ -1,13 +1,22 @@
 package tech.restAPIDev.service;
 
 import java.util.LinkedHashMap;
+import java.util.List;
 import java.util.Map;
 
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+
+import tech.restAPIDev.entity.DataEntity;
+import tech.restAPIDev.repository.DataRepository;
+
 
 
 @Service
 public class MyService {
+	
+	@Autowired
+	public DataRepository repository;
 	
 	public Map<Integer, Integer> readSales() {
 		Map<Integer, Integer> map = new LinkedHashMap<>();
@@ -22,4 +31,10 @@ public class MyService {
 			
 			return map;
 	}
+	
+	public List<DataEntity> readAllResources() {
+		return repository.findAll();
+	}
 }
+
+
