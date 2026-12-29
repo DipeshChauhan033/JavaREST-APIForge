@@ -23,7 +23,7 @@ public class MyService {
 			map.put(2001, 2000);
 			map.put(2002, 2005);
 			map.put(2003, 2100);
-			map.put(2004, 1900);
+			map.put(2004, 7000);
 			map.put(2005, 1950);
 			map.put(2006, 6000);
 			map.put(2007, 5090);
