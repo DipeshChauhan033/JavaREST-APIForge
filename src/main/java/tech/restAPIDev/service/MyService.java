@@ -7,8 +7,8 @@ import java.util.Map;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import tech.restAPIDev.entity.DataEntity;
-import tech.restAPIDev.repository.DataRepository;
+import tech.restAPIDev.entity.db1.DataEntity;
+import tech.restAPIDev.repository.db1.DataRepository;
 
 
 

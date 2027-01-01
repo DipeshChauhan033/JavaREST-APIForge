@@ -1,4 +1,4 @@
-package tech.restAPIDev.entity;
+package tech.restAPIDev.entity.db1;
 
 
 

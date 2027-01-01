@@ -14,7 +14,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseBody;
 
-import tech.restAPIDev.entity.DataEntity;
+import tech.restAPIDev.entity.db1.DataEntity;
 import tech.restAPIDev.pojo.User;
 import tech.restAPIDev.service.MyService;
 
